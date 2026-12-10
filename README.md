@@ -42,13 +42,13 @@ The interesting part isn't the chat UI. It's propagating identity and permission
 
 A full ML lifecycle for a classification problem, covering training, tracking, inference, monitoring, drift detection, explainability, retraining, and challenger comparison.
 
-### Self-developed
+## Self-developed
 
-#### [CertPrepper](https://github.com/AlexHilberer/CredPrepper)
+### [CertPrepper](https://github.com/AlexHilberer/CredPrepper)
 
 A certification exam trainer that covers the whole path from a PDF dump to a verified, searchable question. It offers practice and timed mock exams for learners, and agentic pipelines plus an MCP server that keep the question bank correct. Django, React, and PostgreSQL, self-hosted.
 
-#### [Expense Tracker](https://github.com/AlexHilberer/Expense-Tracker)
+### [Expense Tracker](https://github.com/AlexHilberer/Expense-Tracker)
 
 A self-hosted purchase history built from receipt photos and PDFs. Every receipt is read line by line by an agentic pipeline, checked for arithmetic consistency, and turned into a spending dashboard with price history per product. FastAPI, React, and PostgreSQL.
 

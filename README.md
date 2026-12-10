@@ -10,23 +10,27 @@ A lot of my side projects start with a question like:
 
 ### Things I'm currently exploring
 
-🏗️ **Data platforms**: Spark, Iceberg, Airflow, Trino, semantic layers, and the infrastructure around them
+🏗️ **Data platforms** with Spark, Iceberg, Airflow, Trino, semantic layers, and the infrastructure around them
 
-🤖 **AI systems**: agents, MCP, governed access to enterprise data, and the less glamorous parts between the LLM and production
+🤖 **AI systems** such as agents, MCP, governed access to enterprise data, and the less glamorous parts between the LLM and production
 
-⚙️ **MLOps**: deployment, monitoring, retraining, explainability, and reproducible ML workflows
+⚙️ **MLOps** from deployment and monitoring to retraining, explainability, and reproducible ML workflows
 
-🏠 **Self-hosting**: because running twelve containers locally is apparently a hobby
+🏠 **Self-hosting**, because running a dozen containers locally is apparently a hobby
 
-☁️ **Cloud & IaC**: particularly Microsoft Azure, Fabric, and Terraform
+☁️ **Cloud & IaC**, particularly Microsoft Azure, Fabric, and Terraform
 
 ## A few projects
+
+### [Homelab](https://hilberer.dev/homelab/)
+
+A single server that runs DNS, a reverse proxy with real certificates, single sign-on, one shared PostgreSQL, a job scheduler, and a deployment pipeline. Everything is configuration in Git, and each infrastructure component has its own public repository.
 
 ### [On-Prem Data Lakehouse](https://github.com/AlexHilberer/On-Prem-Data-Lakehouse)
 
 A single-host lakehouse with Spark, Iceberg, Airflow, Trino, Ranger, Cube, and Superset.
 
-Built to explore what an enterprise-shaped data platform looks like when you have to own the whole stack: identity, authorization, data quality, and operations included.
+Built to explore what an enterprise-shaped data platform looks like when you have to own the whole stack, including identity, authorization, data quality, and operations.
 
 ### [On-Prem Agentic BI](https://github.com/AlexHilberer/On-Prem-AgenticBI)
 
@@ -36,11 +40,17 @@ The interesting part isn't the chat UI. It's propagating identity and permission
 
 ### [On-Prem MLOps](https://github.com/AlexHilberer/On-Prem-Machine-Learning-Operations)
 
-A full ML lifecycle for a classification problem: training, tracking, inference, monitoring, drift detection, explainability, retraining, and challenger comparison.
+A full ML lifecycle for a classification problem, covering training, tracking, inference, monitoring, drift detection, explainability, retraining, and challenger comparison.
 
-### [Fabric Agentic Analytics](https://github.com/AlexHilberer/Fabric-Agentic-Analytics)
+### Self-developed
 
-A reproducibly deployed Microsoft Fabric analytics platform using Terraform and fabric-cicd, with medallion processing, semantic modelling, Power BI, and an optional AI layer.
+#### [CertPrepper](https://github.com/AlexHilberer/CredPrepper)
+
+A certification exam trainer that covers the whole path from a PDF dump to a verified, searchable question. It offers practice and timed mock exams for learners, and agentic pipelines plus an MCP server that keep the question bank correct. Django, React, and PostgreSQL, self-hosted.
+
+#### [Expense Tracker](https://github.com/AlexHilberer/Expense-Tracker)
+
+A self-hosted purchase history built from receipt photos and PDFs. Every receipt is read line by line by an agentic pipeline, checked for arithmetic consistency, and turned into a spending dashboard with price history per product. FastAPI, React, and PostgreSQL.
 
 ---
 
